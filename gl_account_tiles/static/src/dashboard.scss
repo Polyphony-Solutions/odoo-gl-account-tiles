@@ -1,0 +1,4 @@
+// Odoo's responsive KPI row only enables its built-in card IDs.
+.o_account_dashboard_kpis > .o_account_dashboard_kpi_card[data-kpi-id^="gl_account_"] {
+    display: flex;
+}
