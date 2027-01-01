@@ -11,6 +11,8 @@ See the closing balance of selected general ledger accounts on the Accounting da
 
 Clear the checkbox to remove the tile. The setting is shared within the current company. Standard chart-of-accounts edit permissions govern configuration. Dashboard users see amounts under their existing accounting permissions.
 
+For the step-by-step procedures, see [Manage tiles and check balances by partner](docs/operating-procedures.md).
+
 ## How the figures work
 
 Each tile totals posted debits less credits in company currency through the current user's local date, across all journals. Debit and credit balances are labelled **Dr** and **Cr**. An account with no posted activity shows zero. Each tile and its breakdown use the same company, date and account criteria. Odoo's dashboard KPI setting must be enabled.
