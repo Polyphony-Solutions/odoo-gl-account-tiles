@@ -1,3 +1,5 @@
+<img src="../brand/polyphony-navy.gif" alt="Polyphony Solutions" width="180" height="180">
+
 # GL Account Tiles operating procedures
 
 Applies to Odoo 20 with GL Account Tiles 20.0.1.0.1 installed.

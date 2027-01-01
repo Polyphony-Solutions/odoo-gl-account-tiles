@@ -1,3 +1,5 @@
+<img src="brand/polyphony-navy.gif" alt="Polyphony Solutions" width="180" height="180">
+
 # GL Account Tiles for Odoo 20
 
 See the closing balance of selected general ledger accounts on the Accounting dashboard. Select a tile to explore its journal items grouped by partner, including items without a partner.
