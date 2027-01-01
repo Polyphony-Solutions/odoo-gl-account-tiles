@@ -1,0 +1,12 @@
+<odoo>
+    <record id="view_account_form_dashboard_tile" model="ir.ui.view">
+        <field name="name">account.account.form.dashboard.tile</field>
+        <field name="model">account.account</field>
+        <field name="inherit_id" ref="account.view_account_form"/>
+        <field name="arch" type="xml">
+            <field name="account_type" position="after">
+                <field name="show_gl_dashboard_tile"/>
+            </field>
+        </field>
+    </record>
+</odoo>
