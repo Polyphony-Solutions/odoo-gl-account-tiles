@@ -1,3 +1,5 @@
+<img src="brand/polyphony-navy.gif" alt="Polyphony Solutions" width="180" height="180">
+
 # GL Account Tiles for Odoo 20
 
 See the closing balance of selected general ledger accounts on the Accounting dashboard. Select a tile to explore its journal items grouped by partner, including items without a partner.
@@ -10,6 +12,8 @@ See the closing balance of selected general ledger accounts on the Accounting da
 4. Open **Accounting → Dashboard**. Select the account tile to see the transactions behind its balance.
 
 Clear the checkbox to remove the tile. The setting is shared within the current company. Standard chart-of-accounts edit permissions govern configuration. Dashboard users see amounts under their existing accounting permissions.
+
+For the step-by-step procedures, see [Manage tiles and check balances by partner](docs/operating-procedures.md).
 
 ## How the figures work
 
